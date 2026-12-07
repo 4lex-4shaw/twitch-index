@@ -1,0 +1,11 @@
+test,timing,x,y,spearman,p_naive,n,mean_per_date_rho,p_across_dates,n_dates
+YouTube -> Twitch (game level),"yt_lead (days in [prev_fresh, fresh))",l_units_dm,dlog_twitch (date-demeaned),-0.04132170537315996,0.40923765780167776,401,-0.03702561174819322,0.4505571856979477,9.0
+YouTube -> Twitch (game level),"yt_lead (days in [prev_fresh, fresh))",l_score_dm,dlog_twitch (date-demeaned),-0.027903382379728305,0.5774392953588806,401,-0.02919131055625962,0.6004708643068708,9.0
+YouTube -> Twitch (game level),"yt_lead (days in [prev_fresh, fresh))",new_dm,dlog_twitch (date-demeaned),0.03200843640298149,0.5227375046526922,401,0.040715990788530616,0.5032770995771466,9.0
+YouTube -> Twitch (game level),yt_same_day (fresh day),l_units_dm,dlog_twitch (date-demeaned),0.16209306277783891,0.0004896759930065872,459,0.15006126934806363,0.00011164978006957605,10.0
+YouTube -> Twitch (game level),yt_same_day (fresh day),l_score_dm,dlog_twitch (date-demeaned),0.17064166914801515,0.00023983204960819878,459,0.15906239341906148,0.00016413889046854426,10.0
+YouTube -> Twitch (game level),yt_same_day (fresh day),new_dm,dlog_twitch (date-demeaned),0.1025692190031773,0.02800057848332872,459,0.09934065427848485,0.024607060567002115,10.0
+YouTube -> stock (ticker daily),YT change at scrape D,d log(YT view units),ex_coinc,-0.10794546565638889,0.12528285495598562,203,-0.08663385633973869,0.2544888350782211,15.0
+YouTube -> stock (ticker daily),YT change at scrape D,d log(YT view units),ex_lead1,0.1240951132623586,0.08471780506035909,194,0.11110199324485039,0.30195689846649393,14.0
+YouTube -> stock (ticker daily),YT change at scrape D,d log(YT view units),ex_cum3,0.06797959714554755,0.3960551147871277,158,0.01887929361191392,0.8372837184092045,11.0
+"YouTube -> Twitch (game level) [NO continuity guard, artifact-prone]",yt_same_day (fresh day),l_units_dm,dlog_twitch (date-demeaned),0.21731889886107475,5.769037724307695e-07,519,,,

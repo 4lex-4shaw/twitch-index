@@ -1,0 +1,902 @@
+[
+  {
+    "rank": 1,
+    "name": "Just Chatting",
+    "watch_time_hours": 7004111.0,
+    "stream_time_hours": 99355.0,
+    "peak_viewers": 569926,
+    "average_viewers": 291837,
+    "percent_change": -1.2
+  },
+  {
+    "rank": 2,
+    "name": "Grand Theft Auto VI",
+    "watch_time_hours": 5561017.0,
+    "stream_time_hours": 477294.0,
+    "peak_viewers": 388299,
+    "average_viewers": 231709,
+    "percent_change": -6.1
+  },
+  {
+    "rank": 3,
+    "name": "Counter-Strike",
+    "watch_time_hours": 2349269.0,
+    "stream_time_hours": 31332.0,
+    "peak_viewers": 305248,
+    "average_viewers": 97886,
+    "percent_change": -2.7
+  },
+  {
+    "rank": 4,
+    "name": "World of Warcraft",
+    "watch_time_hours": 1830839.0,
+    "stream_time_hours": 55859.0,
+    "peak_viewers": 110617,
+    "average_viewers": 76284,
+    "percent_change": -10.0
+  },
+  {
+    "rank": 5,
+    "name": "League of Legends",
+    "watch_time_hours": 1814767.0,
+    "stream_time_hours": 48814.0,
+    "peak_viewers": 130683,
+    "average_viewers": 75615,
+    "percent_change": 6.4
+  },
+  {
+    "rank": 6,
+    "name": "ROB RUN",
+    "watch_time_hours": 1217487.0,
+    "stream_time_hours": 21341.0,
+    "peak_viewers": 94180,
+    "average_viewers": 50728,
+    "percent_change": 43.3
+  },
+  {
+    "rank": 7,
+    "name": "Fortnite",
+    "watch_time_hours": 1019801.0,
+    "stream_time_hours": 113538.0,
+    "peak_viewers": 106832,
+    "average_viewers": 42491,
+    "percent_change": 14.0
+  },
+  {
+    "rank": 8,
+    "name": "VALORANT",
+    "watch_time_hours": 960449.0,
+    "stream_time_hours": 55334.0,
+    "peak_viewers": 57715,
+    "average_viewers": 40018,
+    "percent_change": -28.1
+  },
+  {
+    "rank": 9,
+    "name": "Dota 2",
+    "watch_time_hours": 879085.0,
+    "stream_time_hours": 21775.0,
+    "peak_viewers": 63376,
+    "average_viewers": 36628,
+    "percent_change": 0.2
+  },
+  {
+    "rank": 10,
+    "name": "Grand Theft Auto V",
+    "watch_time_hours": 872026.0,
+    "stream_time_hours": 38445.0,
+    "peak_viewers": 73235,
+    "average_viewers": 36334,
+    "percent_change": 13.8
+  },
+  {
+    "rank": 11,
+    "name": "IRL",
+    "watch_time_hours": 756960.0,
+    "stream_time_hours": 10209.0,
+    "peak_viewers": 97748,
+    "average_viewers": 31540,
+    "percent_change": 43.4
+  },
+  {
+    "rank": 12,
+    "name": "Minecraft",
+    "watch_time_hours": 677704.0,
+    "stream_time_hours": 46505.0,
+    "peak_viewers": 58460,
+    "average_viewers": 28237,
+    "percent_change": 11.4
+  },
+  {
+    "rank": 13,
+    "name": "Slots",
+    "watch_time_hours": 661521.0,
+    "stream_time_hours": 2731.0,
+    "peak_viewers": 65130,
+    "average_viewers": 27563,
+    "percent_change": 0.3
+  },
+  {
+    "rank": 14,
+    "name": "Dead by Daylight",
+    "watch_time_hours": 543522.0,
+    "stream_time_hours": 33347.0,
+    "peak_viewers": 31138,
+    "average_viewers": 22646,
+    "percent_change": 7.6
+  },
+  {
+    "rank": 15,
+    "name": "Rainbow Six Siege",
+    "watch_time_hours": 517455.0,
+    "stream_time_hours": 24046.0,
+    "peak_viewers": 52271,
+    "average_viewers": 21560,
+    "percent_change": 213.1
+  },
+  {
+    "rank": 16,
+    "name": "Rust",
+    "watch_time_hours": 474997.0,
+    "stream_time_hours": 3989.0,
+    "peak_viewers": 65773,
+    "average_viewers": 19791,
+    "percent_change": 478.9
+  },
+  {
+    "rank": 17,
+    "name": "Deadlock",
+    "watch_time_hours": 446092.0,
+    "stream_time_hours": 18138.0,
+    "peak_viewers": 27179,
+    "average_viewers": 18587,
+    "percent_change": 5.1
+  },
+  {
+    "rank": 18,
+    "name": "Always On",
+    "watch_time_hours": 432246.0,
+    "stream_time_hours": 12763.0,
+    "peak_viewers": 31697,
+    "average_viewers": 18010,
+    "percent_change": 2.7
+  },
+  {
+    "rank": 19,
+    "name": "Apex Legends",
+    "watch_time_hours": 413638.0,
+    "stream_time_hours": 33442.0,
+    "peak_viewers": 25305,
+    "average_viewers": 17234,
+    "percent_change": 3.1
+  },
+  {
+    "rank": 20,
+    "name": "Marvel Rivals",
+    "watch_time_hours": 388496.0,
+    "stream_time_hours": 22138.0,
+    "peak_viewers": 27128,
+    "average_viewers": 16187,
+    "percent_change": -16.9
+  },
+  {
+    "rank": 21,
+    "name": "Tibia",
+    "watch_time_hours": 367475.0,
+    "stream_time_hours": 11125.0,
+    "peak_viewers": 24452,
+    "average_viewers": 15311,
+    "percent_change": -12.3
+  },
+  {
+    "rank": 22,
+    "name": "EA Sports FC 27",
+    "watch_time_hours": 367438.0,
+    "stream_time_hours": 13039.0,
+    "peak_viewers": 82461,
+    "average_viewers": 15309,
+    "percent_change": -16.7
+  },
+  {
+    "rank": 23,
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "watch_time_hours": 353441.0,
+    "stream_time_hours": 4797.0,
+    "peak_viewers": 27106,
+    "average_viewers": 14726,
+    "percent_change": 54.5
+  },
+  {
+    "rank": 24,
+    "name": "World of Tanks",
+    "watch_time_hours": 342007.0,
+    "stream_time_hours": 3319.0,
+    "peak_viewers": 34925,
+    "average_viewers": 14250,
+    "percent_change": -7.8
+  },
+  {
+    "rank": 25,
+    "name": "Overwatch",
+    "watch_time_hours": 329438.0,
+    "stream_time_hours": 23249.0,
+    "peak_viewers": 18149,
+    "average_viewers": 13726,
+    "percent_change": -3.3
+  },
+  {
+    "rank": 26,
+    "name": "Call of Duty: Warzone",
+    "watch_time_hours": 299260.0,
+    "stream_time_hours": 23792.0,
+    "peak_viewers": 22540,
+    "average_viewers": 12469,
+    "percent_change": 8.6
+  },
+  {
+    "rank": 27,
+    "name": "Old School RuneScape",
+    "watch_time_hours": 292832.0,
+    "stream_time_hours": 4184.0,
+    "peak_viewers": 29757,
+    "average_viewers": 12201,
+    "percent_change": 50.9
+  },
+  {
+    "rank": 28,
+    "name": "ASMR",
+    "watch_time_hours": 243418.0,
+    "stream_time_hours": 3961.0,
+    "peak_viewers": 15508,
+    "average_viewers": 10142,
+    "percent_change": -8.8
+  },
+  {
+    "rank": 29,
+    "name": "Art",
+    "watch_time_hours": 238898.0,
+    "stream_time_hours": 14618.0,
+    "peak_viewers": 13144,
+    "average_viewers": 9954,
+    "percent_change": 5.1
+  },
+  {
+    "rank": 30,
+    "name": "Virtual Casino",
+    "watch_time_hours": 238089.0,
+    "stream_time_hours": 762.0,
+    "peak_viewers": 15338,
+    "average_viewers": 9920,
+    "percent_change": -11.4
+  },
+  {
+    "rank": 31,
+    "name": "AION 2",
+    "watch_time_hours": 236028.0,
+    "stream_time_hours": 6863.0,
+    "peak_viewers": 14522,
+    "average_viewers": 9834,
+    "percent_change": -18.2
+  },
+  {
+    "rank": 32,
+    "name": "Hearthstone",
+    "watch_time_hours": 220986.0,
+    "stream_time_hours": 2509.0,
+    "peak_viewers": 18836,
+    "average_viewers": 9207,
+    "percent_change": 52.5
+  },
+  {
+    "rank": 33,
+    "name": "Escape from Tarkov",
+    "watch_time_hours": 215720.0,
+    "stream_time_hours": 7865.0,
+    "peak_viewers": 18182,
+    "average_viewers": 8988,
+    "percent_change": 0.3
+  },
+  {
+    "rank": 34,
+    "name": "Diablo IV",
+    "watch_time_hours": 197345.0,
+    "stream_time_hours": 4631.0,
+    "peak_viewers": 29921,
+    "average_viewers": 8222,
+    "percent_change": 1168.0
+  },
+  {
+    "rank": 35,
+    "name": "Street Fighter 6",
+    "watch_time_hours": 197063.0,
+    "stream_time_hours": 3157.0,
+    "peak_viewers": 32750,
+    "average_viewers": 8210,
+    "percent_change": 103.9
+  },
+  {
+    "rank": 36,
+    "name": "Rocket League",
+    "watch_time_hours": 196007.0,
+    "stream_time_hours": 16473.0,
+    "peak_viewers": 38151,
+    "average_viewers": 8166,
+    "percent_change": 29.1
+  },
+  {
+    "rank": 37,
+    "name": "Teamfight Tactics",
+    "watch_time_hours": 179954.0,
+    "stream_time_hours": 2597.0,
+    "peak_viewers": 10948,
+    "average_viewers": 7498,
+    "percent_change": 18.8
+  },
+  {
+    "rank": 38,
+    "name": "PUBG: BATTLEGROUNDS",
+    "watch_time_hours": 171491.0,
+    "stream_time_hours": 8170.0,
+    "peak_viewers": 23172,
+    "average_viewers": 7145,
+    "percent_change": 23.1
+  },
+  {
+    "rank": 39,
+    "name": "Call of Duty: Modern Warfare 4",
+    "watch_time_hours": 170936.0,
+    "stream_time_hours": 19578.0,
+    "peak_viewers": 12650,
+    "average_viewers": 7122,
+    "percent_change": -2.7
+  },
+  {
+    "rank": 40,
+    "name": "The Legend of Zelda: Ocarina of Time",
+    "watch_time_hours": 164088.0,
+    "stream_time_hours": 7726.0,
+    "peak_viewers": 12867,
+    "average_viewers": 6837,
+    "percent_change": -21.1
+  },
+  {
+    "rank": 41,
+    "name": "ARC Raiders",
+    "watch_time_hours": 163804.0,
+    "stream_time_hours": 13402.0,
+    "peak_viewers": 13725,
+    "average_viewers": 6825,
+    "percent_change": -14.3
+  },
+  {
+    "rank": 42,
+    "name": "QSMP",
+    "watch_time_hours": 151943.0,
+    "stream_time_hours": 163.0,
+    "peak_viewers": 45727,
+    "average_viewers": 6330,
+    "percent_change": 2250.2
+  },
+  {
+    "rank": 43,
+    "name": "Music",
+    "watch_time_hours": 144286.0,
+    "stream_time_hours": 9139.0,
+    "peak_viewers": 8802,
+    "average_viewers": 6011,
+    "percent_change": 15.9
+  },
+  {
+    "rank": 44,
+    "name": "Games + Demos",
+    "watch_time_hours": 139565.0,
+    "stream_time_hours": 11649.0,
+    "peak_viewers": 65273,
+    "average_viewers": 5815,
+    "percent_change": 48.4
+  },
+  {
+    "rank": 45,
+    "name": "DJs",
+    "watch_time_hours": 137335.0,
+    "stream_time_hours": 3605.0,
+    "peak_viewers": 11215,
+    "average_viewers": 5722,
+    "percent_change": -8.1
+  },
+  {
+    "rank": 46,
+    "name": "Retro",
+    "watch_time_hours": 133829.0,
+    "stream_time_hours": 5671.0,
+    "peak_viewers": 8538,
+    "average_viewers": 5576,
+    "percent_change": -3.8
+  },
+  {
+    "rank": 47,
+    "name": "Haishin",
+    "watch_time_hours": 129396.0,
+    "stream_time_hours": 19.0,
+    "peak_viewers": 73576,
+    "average_viewers": 5391,
+    "percent_change": 1668.4
+  },
+  {
+    "rank": 48,
+    "name": "Queen's Domain",
+    "watch_time_hours": 128512.0,
+    "stream_time_hours": 1652.0,
+    "peak_viewers": 18262,
+    "average_viewers": 5354,
+    "percent_change": 205.8
+  },
+  {
+    "rank": 49,
+    "name": "ELDEN RING",
+    "watch_time_hours": 127893.0,
+    "stream_time_hours": 5466.0,
+    "peak_viewers": 15805,
+    "average_viewers": 5328,
+    "percent_change": -9.6
+  },
+  {
+    "rank": 50,
+    "name": "Subnautica 2",
+    "watch_time_hours": 126862.0,
+    "stream_time_hours": 3098.0,
+    "peak_viewers": 24455,
+    "average_viewers": 5285,
+    "percent_change": 498.6
+  },
+  {
+    "rank": 51,
+    "name": "Animals, Aquariums, and Zoos",
+    "watch_time_hours": 121995.0,
+    "stream_time_hours": 7146.0,
+    "peak_viewers": 6778,
+    "average_viewers": 5083,
+    "percent_change": -0.8
+  },
+  {
+    "rank": 52,
+    "name": "Path of Exile 2",
+    "watch_time_hours": 120609.0,
+    "stream_time_hours": 2146.0,
+    "peak_viewers": 12538,
+    "average_viewers": 5025,
+    "percent_change": -30.7
+  },
+  {
+    "rank": 53,
+    "name": "The Isle",
+    "watch_time_hours": 118175.0,
+    "stream_time_hours": 1961.0,
+    "peak_viewers": 19835,
+    "average_viewers": 4923,
+    "percent_change": 51.2
+  },
+  {
+    "rank": 54,
+    "name": "Age of Empires II",
+    "watch_time_hours": 116935.0,
+    "stream_time_hours": 789.0,
+    "peak_viewers": 47406,
+    "average_viewers": 4872,
+    "percent_change": 384.9
+  },
+  {
+    "rank": 55,
+    "name": "Path of Exile",
+    "watch_time_hours": 113322.0,
+    "stream_time_hours": 3340.0,
+    "peak_viewers": 8570,
+    "average_viewers": 4721,
+    "percent_change": -2.0
+  },
+  {
+    "rank": 56,
+    "name": "Talk Shows & Podcasts",
+    "watch_time_hours": 108300.0,
+    "stream_time_hours": 6026.0,
+    "peak_viewers": 9604,
+    "average_viewers": 4512,
+    "percent_change": -8.6
+  },
+  {
+    "rank": 57,
+    "name": "Knight Online",
+    "watch_time_hours": 107742.0,
+    "stream_time_hours": 1688.0,
+    "peak_viewers": 11124,
+    "average_viewers": 4489,
+    "percent_change": 17.5
+  },
+  {
+    "rank": 58,
+    "name": "Sports",
+    "watch_time_hours": 105608.0,
+    "stream_time_hours": 2545.0,
+    "peak_viewers": 10307,
+    "average_viewers": 4400,
+    "percent_change": -14.0
+  },
+  {
+    "rank": 59,
+    "name": "How They Built the Pyramids",
+    "watch_time_hours": 98440.0,
+    "stream_time_hours": 309.0,
+    "peak_viewers": 23010,
+    "average_viewers": 4101,
+    "percent_change": 101.4
+  },
+  {
+    "rank": 60,
+    "name": "VRChat",
+    "watch_time_hours": 97908.0,
+    "stream_time_hours": 2200.0,
+    "peak_viewers": 7476,
+    "average_viewers": 4079,
+    "percent_change": 8.7
+  },
+  {
+    "rank": 61,
+    "name": "Black Desert",
+    "watch_time_hours": 97711.0,
+    "stream_time_hours": 2831.0,
+    "peak_viewers": 6759,
+    "average_viewers": 4071,
+    "percent_change": 2.0
+  },
+  {
+    "rank": 62,
+    "name": "ROBLOX",
+    "watch_time_hours": 97703.0,
+    "stream_time_hours": 28201.0,
+    "peak_viewers": 28033,
+    "average_viewers": 4070,
+    "percent_change": 8.0
+  },
+  {
+    "rank": 63,
+    "name": "nanos world",
+    "watch_time_hours": 96475.0,
+    "stream_time_hours": 1494.0,
+    "peak_viewers": 13889,
+    "average_viewers": 4019,
+    "percent_change": 7.3
+  },
+  {
+    "rank": 64,
+    "name": "The Witcher 3: Wild Hunt Remastered",
+    "watch_time_hours": 90723.0,
+    "stream_time_hours": 1816.0,
+    "peak_viewers": 24360,
+    "average_viewers": 3780,
+    "percent_change": 569.2
+  },
+  {
+    "rank": 65,
+    "name": "Delta Force",
+    "watch_time_hours": 90293.0,
+    "stream_time_hours": 3589.0,
+    "peak_viewers": 9479,
+    "average_viewers": 3762,
+    "percent_change": -8.7
+  },
+  {
+    "rank": 66,
+    "name": "Crypto",
+    "watch_time_hours": 89578.0,
+    "stream_time_hours": 2725.0,
+    "peak_viewers": 7712,
+    "average_viewers": 3732,
+    "percent_change": -1.4
+  },
+  {
+    "rank": 67,
+    "name": "Chess",
+    "watch_time_hours": 87775.0,
+    "stream_time_hours": 1920.0,
+    "peak_viewers": 21467,
+    "average_viewers": 3657,
+    "percent_change": -51.4
+  },
+  {
+    "rank": 68,
+    "name": "Trees Hate You",
+    "watch_time_hours": 87329.0,
+    "stream_time_hours": 505.0,
+    "peak_viewers": 27006,
+    "average_viewers": 3638,
+    "percent_change": 217.1
+  },
+  {
+    "rank": 69,
+    "name": "I'm Only Sleeping",
+    "watch_time_hours": 82764.0,
+    "stream_time_hours": 2828.0,
+    "peak_viewers": 6624,
+    "average_viewers": 3448,
+    "percent_change": 6.1
+  },
+  {
+    "rank": 70,
+    "name": "Genshin Impact",
+    "watch_time_hours": 82754.0,
+    "stream_time_hours": 6590.0,
+    "peak_viewers": 5870,
+    "average_viewers": 3448,
+    "percent_change": 32.8
+  },
+  {
+    "rank": 71,
+    "name": "Project Zomboid",
+    "watch_time_hours": 77688.0,
+    "stream_time_hours": 2693.0,
+    "peak_viewers": 14441,
+    "average_viewers": 3237,
+    "percent_change": 72.6
+  },
+  {
+    "rank": 72,
+    "name": "Special Events",
+    "watch_time_hours": 76567.0,
+    "stream_time_hours": 1872.0,
+    "peak_viewers": 13481,
+    "average_viewers": 3190,
+    "percent_change": -56.3
+  },
+  {
+    "rank": 73,
+    "name": "Once Human",
+    "watch_time_hours": 75948.0,
+    "stream_time_hours": 3549.0,
+    "peak_viewers": 5698,
+    "average_viewers": 3164,
+    "percent_change": 2.1
+  },
+  {
+    "rank": 74,
+    "name": "MapleStory",
+    "watch_time_hours": 75335.0,
+    "stream_time_hours": 2009.0,
+    "peak_viewers": 7924,
+    "average_viewers": 3138,
+    "percent_change": 45.7
+  },
+  {
+    "rank": 75,
+    "name": "The Auction Game",
+    "watch_time_hours": 75031.0,
+    "stream_time_hours": 6.0,
+    "peak_viewers": 38288,
+    "average_viewers": 3126,
+    "percent_change": null
+  },
+  {
+    "rank": 76,
+    "name": "Safari Cannon",
+    "watch_time_hours": 74764.0,
+    "stream_time_hours": 4.0,
+    "peak_viewers": 42017,
+    "average_viewers": 3115,
+    "percent_change": 1869000.0
+  },
+  {
+    "rank": 77,
+    "name": "DayZ",
+    "watch_time_hours": 73579.0,
+    "stream_time_hours": 3791.0,
+    "peak_viewers": 6309,
+    "average_viewers": 3065,
+    "percent_change": -17.3
+  },
+  {
+    "rank": 78,
+    "name": "Red Dead Redemption II",
+    "watch_time_hours": 71906.0,
+    "stream_time_hours": 7048.0,
+    "peak_viewers": 6514,
+    "average_viewers": 2996,
+    "percent_change": -3.0
+  },
+  {
+    "rank": 79,
+    "name": "Heroes of Might and Magic III: The Restoration of Erathia",
+    "watch_time_hours": 71293.0,
+    "stream_time_hours": 651.0,
+    "peak_viewers": 8105,
+    "average_viewers": 2970,
+    "percent_change": 14.8
+  },
+  {
+    "rank": 80,
+    "name": "Slay the Spire II",
+    "watch_time_hours": 69939.0,
+    "stream_time_hours": 1725.0,
+    "peak_viewers": 7878,
+    "average_viewers": 2914,
+    "percent_change": -0.8
+  },
+  {
+    "rank": 81,
+    "name": "Phantom Blade Zero",
+    "watch_time_hours": 69852.0,
+    "stream_time_hours": 5902.0,
+    "peak_viewers": 6635,
+    "average_viewers": 2910,
+    "percent_change": 43.4
+  },
+  {
+    "rank": 82,
+    "name": "Marbles on Stream",
+    "watch_time_hours": 68514.0,
+    "stream_time_hours": 2169.0,
+    "peak_viewers": 5747,
+    "average_viewers": 2854,
+    "percent_change": 21.8
+  },
+  {
+    "rank": 83,
+    "name": "Albion Online",
+    "watch_time_hours": 67908.0,
+    "stream_time_hours": 1970.0,
+    "peak_viewers": 4552,
+    "average_viewers": 2829,
+    "percent_change": -9.5
+  },
+  {
+    "rank": 84,
+    "name": "Co-working & Studying",
+    "watch_time_hours": 67638.0,
+    "stream_time_hours": 4463.0,
+    "peak_viewers": 5048,
+    "average_viewers": 2818,
+    "percent_change": 13.7
+  },
+  {
+    "rank": 85,
+    "name": "Metal Gear Solid: Peace Walker - HD Edition",
+    "watch_time_hours": 67269.0,
+    "stream_time_hours": 9.0,
+    "peak_viewers": 10844,
+    "average_viewers": 2802,
+    "percent_change": 1925.0
+  },
+  {
+    "rank": 86,
+    "name": "Star Citizen",
+    "watch_time_hours": 67143.0,
+    "stream_time_hours": 2372.0,
+    "peak_viewers": 4227,
+    "average_viewers": 2797,
+    "percent_change": -16.7
+  },
+  {
+    "rank": 87,
+    "name": "Two Point Museum",
+    "watch_time_hours": 67141.0,
+    "stream_time_hours": 372.0,
+    "peak_viewers": 27293,
+    "average_viewers": 2797,
+    "percent_change": 15735.1
+  },
+  {
+    "rank": 88,
+    "name": "FINAL FANTASY XIV ONLINE",
+    "watch_time_hours": 66461.0,
+    "stream_time_hours": 6042.0,
+    "peak_viewers": 6200,
+    "average_viewers": 2769,
+    "percent_change": -6.1
+  },
+  {
+    "rank": 89,
+    "name": "Cyberpunk 2077",
+    "watch_time_hours": 65650.0,
+    "stream_time_hours": 5868.0,
+    "peak_viewers": 6104,
+    "average_viewers": 2735,
+    "percent_change": -0.8
+  },
+  {
+    "rank": 90,
+    "name": "Can 'Em All",
+    "watch_time_hours": 64025.0,
+    "stream_time_hours": 241.0,
+    "peak_viewers": 19567,
+    "average_viewers": 2667,
+    "percent_change": 360.2
+  },
+  {
+    "rank": 91,
+    "name": "Arena Breakout: Infinite",
+    "watch_time_hours": 61630.0,
+    "stream_time_hours": 3877.0,
+    "peak_viewers": 4883,
+    "average_viewers": 2567,
+    "percent_change": -9.7
+  },
+  {
+    "rank": 92,
+    "name": "Carmageddon TDR 2000",
+    "watch_time_hours": 61073.0,
+    "stream_time_hours": 10.0,
+    "peak_viewers": 8138,
+    "average_viewers": 2544,
+    "percent_change": 106.1
+  },
+  {
+    "rank": 93,
+    "name": "NBA 2K27",
+    "watch_time_hours": 60729.0,
+    "stream_time_hours": 13408.0,
+    "peak_viewers": 4702,
+    "average_viewers": 2530,
+    "percent_change": -2.7
+  },
+  {
+    "rank": 94,
+    "name": "SHRED A BILLION",
+    "watch_time_hours": 59720.0,
+    "stream_time_hours": 313.0,
+    "peak_viewers": 16858,
+    "average_viewers": 2488,
+    "percent_change": 68.3
+  },
+  {
+    "rank": 95,
+    "name": "WARDOGS",
+    "watch_time_hours": 59557.0,
+    "stream_time_hours": 5512.0,
+    "peak_viewers": 4495,
+    "average_viewers": 2481,
+    "percent_change": -10.8
+  },
+  {
+    "rank": 96,
+    "name": "Poker",
+    "watch_time_hours": 57927.0,
+    "stream_time_hours": 1483.0,
+    "peak_viewers": 5252,
+    "average_viewers": 2413,
+    "percent_change": -42.8
+  },
+  {
+    "rank": 97,
+    "name": "Tom Clancy's The Division 2",
+    "watch_time_hours": 57061.0,
+    "stream_time_hours": 3635.0,
+    "peak_viewers": 5194,
+    "average_viewers": 2377,
+    "percent_change": 16.2
+  },
+  {
+    "rank": 98,
+    "name": "Mobile Legends: Bang Bang",
+    "watch_time_hours": 54116.0,
+    "stream_time_hours": 2349.0,
+    "peak_viewers": 15274,
+    "average_viewers": 2254,
+    "percent_change": -4.7
+  },
+  {
+    "rank": 99,
+    "name": "Hunt: Showdown 1896",
+    "watch_time_hours": 53408.0,
+    "stream_time_hours": 4130.0,
+    "peak_viewers": 6654,
+    "average_viewers": 2225,
+    "percent_change": 11.9
+  },
+  {
+    "rank": 100,
+    "name": "Scawy Game",
+    "watch_time_hours": 52057.0,
+    "stream_time_hours": 134.0,
+    "peak_viewers": 22020,
+    "average_viewers": 2169,
+    "percent_change": 1141.5
+  }
+]

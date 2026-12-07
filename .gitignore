@@ -1,0 +1,44 @@
+# Virtualenvs and Python debris
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# Logs
+*.log
+
+# Local caches (analysis pickle, tool caches)
+.cache/
+*.pkl
+
+# Credentials, cookies, sessions — none are in the tree today;
+# keep them out if they appear later.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cookie
+*cookies*
+*.session
+*session*.json
+.secrets/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local backup copies (canonical history is data/snapshots + raw/sully_archive)
+*.bak
+*.bak_*
+*.orig
+*.orig_*
