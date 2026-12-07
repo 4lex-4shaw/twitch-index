@@ -2,7 +2,7 @@
 
 A daily ranking of games on Twitch by **1-day hours watched** (from [SullyGnome](https://sullygnome.com)), with a YouTube index score, publisher tags, and day-over-day change.
 
-The latest table is in [output/twitch_index.html](output/twitch_index.html). View it as a rendered page via [GitHub Pages](https://4lex-4shaw.github.io/twitch-index/) or [raw.githack](https://raw.githack.com/4lex-4shaw/twitch-index/main/output/twitch_index.html).
+The latest table is in [output/twitch_index.html](output/twitch_index.html). View it as a rendered page via [GitHub Pages](https://4lex-4shaw.github.io/twitch-index/) (the first build can take a minute or two) or [raw.githack](https://raw.githack.com/4lex-4shaw/twitch-index/main/output/twitch_index.html).
 
 Tabular exports for the same run live in `output/latest.json`, `output/latest.csv`, and `output/latest.md`.
 
