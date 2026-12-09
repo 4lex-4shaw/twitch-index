@@ -1,6 +1,6 @@
-# Twitch Index — 2026-12-08
+# Twitch Index — 2026-12-09
 
-Generated: `2026-12-08T14:51:55.807204+00:00`  
+Generated: `2026-12-09T14:50:00.923026+00:00`  
 Ranking: `twitch_hours_1d`  
 Sources: TwitchMetrics=twitchmetrics_live; SullyGnome=present; YouTube=present
 
@@ -10,108 +10,110 @@ Sources: TwitchMetrics=twitchmetrics_live; SullyGnome=present; YouTube=present
 
 | Rank | Game | Publisher | Twitch hours (1d) | YouTube score | New YT | View units | Daily Δ % | Combined |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | Just Chatting | N/A (category) | 6,418,861 | — | — | — | -8.20% | 6,418,861 |
-| 2 | Grand Theft Auto VI | Unknown | 2,990,422 | 345,666,069 | 9 | 38,407,341 | -9.70% | 2,990,422 |
-| 3 | Fortnite | Epic Games | 2,255,944 | 37,834,062 | 7 | 5,404,866 | -47.90% | 2,255,944 |
-| 4 | World of Warcraft | Blizzard Entertainment | 1,823,616 | 26,580,735 | 3 | 8,860,245 | -3.30% | 1,823,616 |
-| 5 | League of Legends | Riot Games | 1,745,495 | 31,654,780 | 10 | 3,165,478 | -5.20% | 1,745,495 |
-| 6 | Dota 2 | Valve | 1,409,525 | 1,818,790 | 5 | 363,758 | -1.30% | 1,409,525 |
-| 7 | ROB RUN | Unknown | 1,054,467 | 6,623,226 | 6 | 1,103,871 | -9.70% | 1,054,467 |
-| 8 | Counter-Strike | Valve | 1,031,443 | 280,881,136 | 8 | 35,110,142 | -64.50% | 1,031,443 |
-| 9 | VALORANT | Riot Games | 1,026,138 | 9,358,358 | 2 | 4,679,179 | -25.20% | 1,026,138 |
-| 10 | Grand Theft Auto V | Rockstar Games | 862,838 | 128,182,876 | 4 | 32,045,719 | -18.20% | 862,838 |
-| 11 | IRL | N/A (category) | 826,058 | — | — | — | -31.60% | 826,058 |
-| 12 | Teamfight Tactics | Riot Games | 641,956 | 647,570 | 5 | 129,514 | -2.50% | 641,956 |
-| 13 | Minecraft | Microsoft / Mojang | 616,795 | 0 | 0 | 0 | -28.80% | 616,795 |
-| 14 | Always On | N/A (category) | 566,563 | — | — | — | +32.00% | 566,563 |
-| 15 | World of Tanks | Wargaming | 549,271 | 1,232,095 | 5 | 246,419 | +10.60% | 549,271 |
-| 16 | Slots | N/A (category) | 522,566 | — | — | — | -5.50% | 522,566 |
-| 17 | Overwatch | Blizzard Entertainment | 507,723 | 9,783,836 | 4 | 2,445,959 | -69.50% | 507,723 |
-| 18 | Apex Legends | Electronic Arts / Respawn | 478,480 | 20,776,912 | 8 | 2,597,114 | +34.50% | 478,480 |
-| 19 | Path of Exile 2 | Grinding Gear Games | 469,763 | 18,131,224 | 8 | 2,266,403 | +87.60% | 469,763 |
-| 20 | Tibia | Unknown | 454,446 | 5,958,658 | 1 | 5,958,658 | +9.40% | 454,446 |
-| 21 | DRAGON QUEST MONSTERS: The Withered World | Unknown | 415,824 | 398,140 | 4 | 99,535 | -43.60% | 415,824 |
-| 22 | Dead by Daylight | Behaviour Interactive | 399,709 | 17,069,220 | 7 | 2,438,460 | -13.50% | 399,709 |
-| 23 | Deadlock | Valve | 366,104 | 17,684,190 | 5 | 3,536,838 | +18.00% | 366,104 |
-| 24 | Marvel Rivals | NetEase | 353,691 | 4,244,716 | 7 | 606,388 | -20.20% | 353,691 |
-| 25 | EA Sports FC 27 | Unknown | 346,815 | 37,531,750 | 10 | 3,753,175 | +13.80% | 346,815 |
-| 26 | Special Events | N/A (category) | 307,372 | — | — | — | -63.40% | 307,372 |
-| 27 | Call of Duty: Warzone | Activision | 289,804 | 67,094,298 | 6 | 11,182,383 | +23.90% | 289,804 |
-| 28 | Virtual Casino | N/A (category) | 278,119 | — | — | — | +21.80% | 278,119 |
-| 29 | Chess | N/A (category) | 269,554 | — | — | — | +30.10% | 269,554 |
-| 30 | ASMR | N/A (category) | 256,128 | — | — | — | -0.90% | 256,128 |
-| 31 | Rainbow Six Siege | Ubisoft | 254,363 | 6,333,480 | 3 | 2,111,160 | +34.30% | 254,363 |
-| 32 | Games + Demos | Unknown | 250,092 | — | — | — | +159.70% | 250,092 |
-| 33 | Art | N/A (category) | 233,899 | — | — | — | +24.90% | 233,899 |
-| 34 | Hearthstone | Blizzard Entertainment | 208,055 | 17,084,853 | 9 | 1,898,317 | +19.70% | 208,055 |
-| 35 | Warhammer 40,000: Dawn of War IV | Unknown | 183,899 | 0 | 0 | 0 | -19.90% | 183,899 |
-| 36 | PUBG: BATTLEGROUNDS | Krafton / Tencent | 183,627 | 522,240 | 5 | 104,448 | -8.00% | 183,627 |
-| 37 | AION 2 | Unknown | 179,913 | 1,344,044 | 4 | 336,011 | -16.20% | 179,913 |
-| 38 | HUNGER | Unknown | 179,548 | 0 | 0 | 0 | -19.00% | 179,548 |
-| 39 | Call of Duty: Modern Warfare 4 | Activision | 172,875 | 6,718,947 | 3 | 2,239,649 | -65.90% | 172,875 |
-| 40 | Retro | N/A (category) | 172,532 | — | — | — | -9.90% | 172,532 |
-| 41 | Street Fighter 6 | Capcom | 166,170 | 2,372,928 | 3 | 790,976 | -12.20% | 166,170 |
-| 42 | ELDEN RING | FromSoftware / Bandai Namco | 164,407 | 67,522,580 | 4 | 16,880,645 | -15.60% | 164,407 |
-| 43 | Fast53 | Unknown | 160,149 | 0 | 0 | 0 | -83.50% | 160,149 |
-| 44 | Escape from Tarkov | Battlestate Games | 157,574 | 3,747,198 | 7 | 535,314 | -20.00% | 157,574 |
-| 45 | Petit Planet | Unknown | 148,528 | 2,391,210 | 9 | 265,690 | +6.20% | 148,528 |
-| 46 | Old School RuneScape | Unknown | 146,669 | 5,765,948 | 4 | 1,441,487 | -7.70% | 146,669 |
-| 47 | ARC Raiders | Unknown | 144,045 | 10,354,045 | 5 | 2,070,809 | +5.50% | 144,045 |
-| 48 | Rocket League | Epic Games | 137,545 | 0 | 0 | 0 | -10.80% | 137,545 |
-| 49 | Animals, Aquariums, and Zoos | N/A (category) | 129,474 | — | — | — | +1.70% | 129,474 |
-| 50 | Lost Bitcoin | Unknown | 128,366 | — | — | — | +204.70% | 128,366 |
-| 51 | DJs | N/A (category) | 126,296 | — | — | — | -32.90% | 126,296 |
-| 52 | Music | N/A (category) | 124,642 | — | — | — | -25.80% | 124,642 |
-| 53 | FINAL FANTASY XIV ONLINE | Square Enix | 121,415 | 1,117,962 | 2 | 558,981 | -8.00% | 121,415 |
-| 54 | Clash Royale | Supercell | 120,918 | — | — | — | +144.10% | 120,918 |
-| 55 | The Legend of Zelda: Ocarina of Time | Unknown | 120,592 | 24,979,000 | 8 | 3,122,375 | -47.40% | 120,592 |
-| 56 | Sports | N/A (category) | 115,452 | — | — | — | -39.10% | 115,452 |
-| 57 | Talk Shows & Podcasts | N/A (category) | 115,420 | — | — | — | +14.40% | 115,420 |
-| 58 | How They Built the Pyramids | Unknown | 111,056 | — | — | — | +1953.90% | 111,056 |
-| 59 | I'm Only Sleeping | Unknown | 108,546 | 28,284 | 4 | 7,071 | -8.90% | 108,546 |
-| 60 | Arena Breakout: Infinite | Unknown | 101,812 | 16,884,245 | 7 | 2,412,035 | -2.50% | 101,812 |
-| 61 | ROBLOX | Roblox Corporation | 100,661 | 104,133,910 | 5 | 20,826,782 | -13.80% | 100,661 |
-| 62 | Black Desert | Pearl Abyss | 100,327 | 11,144,203 | 7 | 1,592,029 | -18.90% | 100,327 |
-| 63 | DayZ | Bohemia Interactive | 99,196 | — | — | — | +25.00% | 99,196 |
-| 64 | nanos world | Unknown | 95,810 | 162,792 | 12 | 13,566 | -15.50% | 95,810 |
-| 65 | Quadrillion Carrots | Unknown | 94,433 | 1,667,988 | 7 | 238,284 | -55.60% | 94,433 |
-| 66 | Dofus | Unknown | 93,675 | — | — | — | +429.10% | 93,675 |
-| 67 | VRChat | VRChat Inc. | 89,145 | 63,060 | 1 | 63,060 | -9.40% | 89,145 |
-| 68 | Crypto | Unknown | 86,579 | — | — | — | +15.50% | 86,579 |
-| 69 | Rust | Facepunch Studios | 84,118 | 84,466,856 | 8 | 10,558,357 | -25.30% | 84,118 |
-| 70 | Diablo IV | Blizzard Entertainment | 83,509 | 7,546,158 | 3 | 2,515,386 | -29.40% | 83,509 |
-| 71 | Romancing SaGa 3 | Unknown | 83,181 | — | — | — | +12150.50% | 83,181 |
-| 72 | Delta Force | TiMi Studio / Tencent | 82,811 | — | — | — | +2.20% | 82,811 |
-| 73 | Albion Online | Sandbox Interactive | 77,166 | — | — | — | +23.20% | 77,166 |
-| 74 | Gray Zone Warfare | Unknown | 76,515 | — | — | — | -16.80% | 76,515 |
-| 75 | Subnautica 2 | Unknown | 76,356 | — | — | — | +95.50% | 76,356 |
-| 76 | Knight Online | Unknown | 74,684 | 6,677,100 | 12 | 556,425 | -31.00% | 74,684 |
-| 77 | Queen's Domain | Unknown | 73,713 | — | — | — | -2.40% | 73,713 |
-| 78 | Pokémon Champions | Unknown | 73,255 | — | — | — | -11.40% | 73,255 |
-| 79 | Heroes of Might and Magic III: The Restoration of Erathia | Unknown | 70,146 | — | — | — | -2.10% | 70,146 |
-| 80 | Attack on Titan 3 | Unknown | 69,628 | — | — | — | +15407.30% | 69,628 |
-| 81 | Star Citizen | Unknown | 68,767 | — | — | — | -13.60% | 68,767 |
-| 82 | Genshin Impact | miHoYo / Hoyoverse | 68,654 | — | — | — | -6.20% | 68,654 |
-| 83 | Warhammer 40,000: Darktide | Unknown | 65,418 | — | — | — | +493.00% | 65,418 |
-| 84 | Project Zomboid | The Indie Stone | 65,011 | — | — | — | +21.20% | 65,011 |
-| 85 | Pools, Hot Tubs, and Beaches | N/A (category) | 64,888 | — | — | — | +81.00% | 64,888 |
-| 86 | Warcraft III | Blizzard Entertainment | 62,356 | — | — | — | +198.80% | 62,356 |
-| 87 | Poker | Unknown | 61,596 | — | — | — | -33.10% | 61,596 |
-| 88 | Mobile Legends: Bang Bang | Moonton / ByteDance | 59,852 | — | — | — | +11.20% | 59,852 |
-| 89 | Once Human | NetEase | 59,795 | — | — | — | +11.70% | 59,795 |
-| 90 | Co-working & Studying | Unknown | 59,636 | — | — | — | +106.50% | 59,636 |
-| 91 | Red Dead Redemption II | Unknown | 59,021 | — | — | — | -27.10% | 59,021 |
-| 92 | Hollow Knight: Silksong | Unknown | 57,474 | — | — | — | -16.90% | 57,474 |
-| 93 | Rayman Legends Retold | Unknown | 56,313 | — | — | — | +99.90% | 56,313 |
-| 94 | Hello Kitty: Party Land | Unknown | 56,188 | — | — | — | +119448.90% | 56,188 |
-| 95 | MapleStory | Nexon | 55,988 | — | — | — | -25.20% | 55,988 |
-| 96 | NBA 2K27 | 2K / Take-Two | 55,984 | — | — | — | -0.40% | 55,984 |
-| 97 | Gaggl | Unknown | 55,507 | — | — | — | +617.60% | 55,507 |
-| 98 | Marbles on Stream | Unknown | 55,273 | — | — | — | -34.70% | 55,273 |
-| 99 | Phasmophobia | Kinetic Games | 53,941 | — | — | — | +67.20% | 53,941 |
-| 100 | just volleyball | Unknown | 52,514 | — | — | — | +126.90% | 52,514 |
-| 101 | Path of Exile | Grinding Gear Games | 10,588,250 (30d) | — | — | — | +18653.21% | 10,588,250 |
-| 102 | WARDOGS | Team17 / BULKHEAD | 3,913,949 (30d) | — | — | — | +7221.68% | 3,913,949 |
-| 103 | The Streamer Awards | Unknown | 3,771,004 (30d) | — | — | — | +0.00% | 3,771,004 |
-| 104 | Super Mario Maker 2 | Unknown | — | 187,284,488 | 8 | 23,410,561 | -100.00% | 0 |
+| 1 | Just Chatting | N/A (category) | 7,112,382 | — | — | — | +10.80% | 7,112,382 |
+| 2 | Grand Theft Auto VI | Unknown | 3,244,401 | 1,799,033,900 | 10 | 179,903,390 | +8.50% | 3,244,401 |
+| 3 | League of Legends | Riot Games | 1,807,776 | 1,043,558,045 | 5 | 208,711,609 | +3.60% | 1,807,776 |
+| 4 | World of Warcraft | Blizzard Entertainment | 1,721,882 | 3,175,332 | 4 | 793,833 | -5.60% | 1,721,882 |
+| 5 | Fortnite | Epic Games | 1,436,211 | 1,038,270 | 3 | 346,090 | -36.30% | 1,436,211 |
+| 6 | Counter-Strike | Valve | 955,696 | 72,510,048 | 8 | 9,063,756 | -7.30% | 955,696 |
+| 7 | ROB RUN | Unknown | 926,862 | 3,933,426 | 7 | 561,918 | -12.10% | 926,862 |
+| 8 | Dota 2 | Valve | 899,475 | 1,039,605 | 5 | 207,921 | -36.20% | 899,475 |
+| 9 | VALORANT | Riot Games | 891,919 | 37,163 | 1 | 37,163 | -13.10% | 891,919 |
+| 10 | Grand Theft Auto V | Rockstar Games | 869,245 | 405,628,458 | 6 | 67,604,743 | +0.70% | 869,245 |
+| 11 | Minecraft | Microsoft / Mojang | 703,711 | 3,167,642,712 | 12 | 263,970,226 | +14.10% | 703,711 |
+| 12 | Path of Exile 2 | Grinding Gear Games | 656,110 | 7,206,096 | 8 | 900,762 | +39.70% | 656,110 |
+| 13 | Teamfight Tactics | Riot Games | 651,059 | 5,651,145 | 5 | 1,130,229 | +1.40% | 651,059 |
+| 14 | Always On | N/A (category) | 648,266 | — | — | — | +14.40% | 648,266 |
+| 15 | IRL | N/A (category) | 618,271 | — | — | — | -25.20% | 618,271 |
+| 16 | Slots | N/A (category) | 579,878 | — | — | — | +11.00% | 579,878 |
+| 17 | Overwatch | Blizzard Entertainment | 560,394 | 3,677,345 | 5 | 735,469 | +10.40% | 560,394 |
+| 18 | Dead by Daylight | Behaviour Interactive | 534,746 | 5,661,135 | 9 | 629,015 | +33.80% | 534,746 |
+| 19 | Apex Legends | Electronic Arts / Respawn | 502,980 | 38,417,688 | 8 | 4,802,211 | +5.10% | 502,980 |
+| 20 | World of Tanks | Wargaming | 483,792 | 37,956,916 | 4 | 9,489,229 | -11.90% | 483,792 |
+| 21 | Tibia | Unknown | 444,705 | 6,714,040 | 4 | 1,678,510 | -2.10% | 444,705 |
+| 22 | Deadlock | Valve | 392,144 | 16,024,304 | 4 | 4,006,076 | +7.10% | 392,144 |
+| 23 | Marvel Rivals | NetEase | 360,818 | 10,594,776 | 4 | 2,648,694 | +2.00% | 360,818 |
+| 24 | Rainbow Six Siege | Ubisoft | 303,968 | 18,450,204 | 4 | 4,612,551 | +19.50% | 303,968 |
+| 25 | Virtual Casino | N/A (category) | 284,258 | — | — | — | +2.20% | 284,258 |
+| 26 | ARC Raiders | Unknown | 279,080 | 1,276,614 | 6 | 212,769 | +93.70% | 279,080 |
+| 27 | Call of Duty: Warzone | Activision | 276,167 | 223,523,540 | 10 | 22,352,354 | -4.70% | 276,167 |
+| 28 | ASMR | N/A (category) | 266,810 | — | — | — | +4.20% | 266,810 |
+| 29 | EA Sports FC 27 | Unknown | 259,636 | 163,879,092 | 9 | 18,208,788 | -25.10% | 259,636 |
+| 30 | DRAGON QUEST MONSTERS: The Withered World | Unknown | 238,728 | 280,165 | 5 | 56,033 | -42.60% | 238,728 |
+| 31 | Art | N/A (category) | 237,870 | — | — | — | +1.70% | 237,870 |
+| 32 | ELDEN RING | FromSoftware / Bandai Namco | 221,039 | 23,246,445 | 3 | 7,748,815 | +34.40% | 221,039 |
+| 33 | Chess | N/A (category) | 220,042 | — | — | — | -18.40% | 220,042 |
+| 34 | Marathon | Unknown | 209,772 | — | — | — | +785.10% | 209,772 |
+| 35 | PUBG: BATTLEGROUNDS | Krafton / Tencent | 198,792 | 30,848,775 | 5 | 6,169,755 | +8.30% | 198,792 |
+| 36 | Hearthstone | Blizzard Entertainment | 192,304 | 7,832,300 | 7 | 1,118,900 | -7.60% | 192,304 |
+| 37 | HUNGER | Unknown | 190,798 | 487,809,938 | 11 | 44,346,358 | +6.30% | 190,798 |
+| 38 | Drunken Goddess Reflux | Unknown | 188,528 | — | — | — | — | 188,528 |
+| 39 | Clash Royale | Supercell | 187,048 | 675,828,736 | 11 | 61,438,976 | +54.70% | 187,048 |
+| 40 | Escape from Tarkov | Battlestate Games | 184,068 | 5,673,330 | 5 | 1,134,666 | +16.80% | 184,068 |
+| 41 | Sports | N/A (category) | 180,850 | — | — | — | +56.60% | 180,850 |
+| 42 | Street Fighter 6 | Capcom | 178,761 | 10,653,895 | 5 | 2,130,779 | +7.60% | 178,761 |
+| 43 | Call of Duty: Modern Warfare 4 | Activision | 177,090 | 1,611,044 | 4 | 402,761 | +2.40% | 177,090 |
+| 44 | Retro | N/A (category) | 166,199 | — | — | — | -3.70% | 166,199 |
+| 45 | Phasmophobia | Kinetic Games | 165,422 | — | — | — | +206.70% | 165,422 |
+| 46 | Petit Planet | Unknown | 161,813 | 59,631,021 | 9 | 6,625,669 | +8.90% | 161,813 |
+| 47 | Super Mario Maker 2 | Unknown | 159,694 | — | — | — | +467.10% | 159,694 |
+| 48 | Special Events | N/A (category) | 157,851 | — | — | — | -48.60% | 157,851 |
+| 49 | AION 2 | Unknown | 155,934 | 431,875 | 5 | 86,375 | -13.30% | 155,934 |
+| 50 | The Legend of Zelda: Ocarina of Time | Unknown | 149,392 | 377,113,952 | 8 | 47,139,244 | +23.90% | 149,392 |
+| 51 | Games + Demos | Unknown | 144,912 | 1,986,492 | 12 | 165,541 | -42.10% | 144,912 |
+| 52 | Guns of Eschaton | Unknown | 144,719 | — | — | — | +206.20% | 144,719 |
+| 53 | Dofus | Unknown | 143,775 | — | — | — | +53.50% | 143,775 |
+| 54 | DJs | N/A (category) | 143,665 | — | — | — | +13.80% | 143,665 |
+| 55 | Rocket League | Epic Games | 137,993 | 64,708,347 | 11 | 5,882,577 | +0.30% | 137,993 |
+| 56 | Animals, Aquariums, and Zoos | N/A (category) | 133,950 | — | — | — | +3.50% | 133,950 |
+| 57 | Old School RuneScape | Unknown | 126,453 | 17,855,328 | 6 | 2,975,888 | -13.80% | 126,453 |
+| 58 | Warhammer 40,000: Space Marine II | Unknown | 124,695 | — | — | — | +2710.30% | 124,695 |
+| 59 | Warhammer 40,000: Dawn of War IV | Unknown | 122,789 | 39,478,512 | 12 | 3,289,876 | -33.20% | 122,789 |
+| 60 | Music | N/A (category) | 121,205 | — | — | — | -2.80% | 121,205 |
+| 61 | Crypto | Unknown | 120,503 | — | — | — | +39.20% | 120,503 |
+| 62 | Arena Breakout: Infinite | Unknown | 115,551 | 314,128 | 4 | 78,532 | +13.50% | 115,551 |
+| 63 | RuneScape: Dragonwilds | Unknown | 112,353 | — | — | — | +2546.70% | 112,353 |
+| 64 | Red Dead Redemption II | Unknown | 107,068 | — | — | — | +81.40% | 107,068 |
+| 65 | The Christmas Shift | Unknown | 103,898 | — | — | — | +45469.30% | 103,898 |
+| 66 | Warhammer 40,000: Darktide | Unknown | 100,606 | — | — | — | +53.80% | 100,606 |
+| 67 | Thief: The Dark Project Remastered | Unknown | 99,716 | — | — | — | +156.80% | 99,716 |
+| 68 | I'm Only Sleeping | Unknown | 99,432 | 6,750 | 5 | 1,350 | -8.40% | 99,432 |
+| 69 | Dumpster Gang | Unknown | 99,263 | — | — | — | +885.10% | 99,263 |
+| 70 | Black Desert | Pearl Abyss | 98,149 | 2,429,215 | 5 | 485,843 | -2.20% | 98,149 |
+| 71 | VRChat | VRChat Inc. | 95,620 | — | — | — | +7.30% | 95,620 |
+| 72 | FINAL FANTASY XIV ONLINE | Square Enix | 95,571 | 192,271 | 1 | 192,271 | -21.30% | 95,571 |
+| 73 | nanos world | Unknown | 86,016 | 3,224 | 2 | 1,612 | -10.20% | 86,016 |
+| 74 | SCRAPSCRAP | Unknown | 84,344 | — | — | — | +157.00% | 84,344 |
+| 75 | ROBLOX | Roblox Corporation | 81,345 | 18,439,287 | 3 | 6,146,429 | -19.20% | 81,345 |
+| 76 | Albion Online | Sandbox Interactive | 79,662 | — | — | — | +3.20% | 79,662 |
+| 77 | Prince of Persia: Warrior Within | Unknown | 78,194 | — | — | — | +601392.30% | 78,194 |
+| 78 | Rust | Facepunch Studios | 77,541 | — | — | — | -7.80% | 77,541 |
+| 79 | MapleStory | Nexon | 76,146 | — | — | — | +36.00% | 76,146 |
+| 80 | Battlefield 6 | Unknown | 75,785 | — | — | — | +166.20% | 75,785 |
+| 81 | DayZ | Bohemia Interactive | 75,553 | 62,072,496 | 12 | 5,172,708 | -23.80% | 75,553 |
+| 82 | Knight Online | Unknown | 74,960 | — | — | — | +0.40% | 74,960 |
+| 83 | Talk Shows & Podcasts | N/A (category) | 72,476 | — | — | — | -37.20% | 72,476 |
+| 84 | Genshin Impact | miHoYo / Hoyoverse | 72,348 | — | — | — | +5.40% | 72,348 |
+| 85 | Heroes of Might and Magic III: The Restoration of Erathia | Unknown | 68,202 | — | — | — | -2.80% | 68,202 |
+| 86 | Diablo IV | Blizzard Entertainment | 67,111 | — | — | — | -19.60% | 67,111 |
+| 87 | Among Us | Innersloth | 66,924 | — | — | — | +931.50% | 66,924 |
+| 88 | The Outlast Trials | Unknown | 66,806 | — | — | — | +382.60% | 66,806 |
+| 89 | Co-working & Studying | Unknown | 64,953 | — | — | — | +8.90% | 64,953 |
+| 90 | QSMP | Unknown | 64,048 | — | — | — | +342.40% | 64,048 |
+| 91 | Midnight Scour | Unknown | 63,555 | — | — | — | — | 63,555 |
+| 92 | Hollow Knight: Silksong | Unknown | 63,239 | — | — | — | +10.00% | 63,239 |
+| 93 | Hunt: Showdown 1896 | Unknown | 62,614 | — | — | — | +78.70% | 62,614 |
+| 94 | NBA 2K27 | 2K / Take-Two | 62,567 | — | — | — | +11.80% | 62,567 |
+| 95 | Star Citizen | Unknown | 61,171 | — | — | — | -11.00% | 61,171 |
+| 96 | Invokyr | Unknown | 60,047 | — | — | — | +63.50% | 60,047 |
+| 97 | Delta Force | TiMi Studio / Tencent | 57,730 | — | — | — | -30.30% | 57,730 |
+| 98 | Warcraft III | Blizzard Entertainment | 56,463 | — | — | — | -9.50% | 56,463 |
+| 99 | Mobile Legends: Bang Bang | Moonton / ByteDance | 56,058 | — | — | — | -6.30% | 56,058 |
+| 100 | Path of Exile | Grinding Gear Games | 10,588,250 (30d) | — | — | — | +0.00% | 10,588,250 |
+| 101 | WARDOGS | Team17 / BULKHEAD | 3,913,949 (30d) | — | — | — | +0.00% | 3,913,949 |
+| 102 | The Streamer Awards | Unknown | 3,771,004 (30d) | — | — | — | +0.00% | 3,771,004 |
+| 103 | Fast53 | Unknown | — | 45,063,720 | 12 | 3,755,310 | -100.00% | 0 |
+| 104 | Lost Bitcoin | Unknown | — | 2,454,528 | 12 | 204,544 | -100.00% | 0 |
+| 105 | How They Built The Pyramids | Unknown | — | 20,511,180 | 12 | 1,709,265 | -100.00% | 0 |
+| 106 | Quadrillion Carrots | Unknown | — | 4,688,662 | 11 | 426,242 | -100.00% | 0 |
 
