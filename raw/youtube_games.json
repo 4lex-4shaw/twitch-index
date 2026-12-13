@@ -1,46 +1,38 @@
 [
   {
-    "game": "World of Warcraft",
-    "youtube_score": 1574310468,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 131192539,
-    "youtube_returning_videos": 0,
-    "hours": 1574310468
+    "game": "The Game Awards",
+    "youtube_score": 197024191,
+    "youtube_new_videos": 7,
+    "youtube_view_units": 28146313,
+    "youtube_returning_videos": 5,
+    "hours": 197024191
   },
   {
     "game": "Counter-Strike",
-    "youtube_score": 0,
-    "youtube_new_videos": 0,
-    "youtube_view_units": 0,
+    "youtube_score": 277014456,
+    "youtube_new_videos": 12,
+    "youtube_view_units": 23084538,
     "youtube_returning_videos": 0,
-    "hours": 0
+    "hours": 277014456
   },
   {
-    "game": "Grand Theft Auto VI",
-    "youtube_score": 202991696,
-    "youtube_new_videos": 8,
-    "youtube_view_units": 25373962,
-    "youtube_returning_videos": 4,
-    "hours": 202991696
+    "game": "Path of Exile 2",
+    "youtube_score": 21197274,
+    "youtube_new_videos": 7,
+    "youtube_view_units": 3028182,
+    "youtube_returning_videos": 5,
+    "hours": 21197274
   },
   {
     "game": "League of Legends",
-    "youtube_score": 957558980,
-    "youtube_new_videos": 7,
-    "youtube_view_units": 136794140,
-    "youtube_returning_videos": 5,
-    "hours": 957558980
+    "youtube_score": 1951615,
+    "youtube_new_videos": 5,
+    "youtube_view_units": 390323,
+    "youtube_returning_videos": 7,
+    "hours": 1951615
   },
   {
-    "game": "Movie Night",
-    "youtube_score": 31804776,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 2650398,
-    "youtube_returning_videos": 0,
-    "hours": 31804776
-  },
-  {
-    "game": "Dota 2",
+    "game": "World of Warcraft",
     "youtube_score": 0,
     "youtube_new_videos": 0,
     "youtube_view_units": 0,
@@ -49,238 +41,230 @@
   },
   {
     "game": "VALORANT",
-    "youtube_score": 6041020,
+    "youtube_score": 2193972,
     "youtube_new_videos": 4,
-    "youtube_view_units": 1510255,
+    "youtube_view_units": 548493,
     "youtube_returning_videos": 8,
-    "hours": 6041020
+    "hours": 2193972
+  },
+  {
+    "game": "Grand Theft Auto VI",
+    "youtube_score": 1563564680,
+    "youtube_new_videos": 10,
+    "youtube_view_units": 156356468,
+    "youtube_returning_videos": 2,
+    "hours": 1563564680
+  },
+  {
+    "game": "Movie Night",
+    "youtube_score": 73,
+    "youtube_new_videos": 1,
+    "youtube_view_units": 73,
+    "youtube_returning_videos": 11,
+    "hours": 73
+  },
+  {
+    "game": "Dota 2",
+    "youtube_score": 31012432,
+    "youtube_new_videos": 11,
+    "youtube_view_units": 2819312,
+    "youtube_returning_videos": 0,
+    "hours": 31012432
   },
   {
     "game": "Fortnite",
-    "youtube_score": 2194722,
-    "youtube_new_videos": 3,
-    "youtube_view_units": 731574,
-    "youtube_returning_videos": 7,
-    "hours": 2194722
-  },
-  {
-    "game": "Rocket League",
-    "youtube_score": 398741704,
-    "youtube_new_videos": 8,
-    "youtube_view_units": 49842713,
-    "youtube_returning_videos": 4,
-    "hours": 398741704
+    "youtube_score": 28537128,
+    "youtube_new_videos": 6,
+    "youtube_view_units": 4756188,
+    "youtube_returning_videos": 6,
+    "hours": 28537128
   },
   {
     "game": "Grand Theft Auto V",
-    "youtube_score": 1256152320,
+    "youtube_score": 530596464,
     "youtube_new_videos": 6,
-    "youtube_view_units": 209358720,
+    "youtube_view_units": 88432744,
     "youtube_returning_videos": 6,
-    "hours": 1256152320
-  },
-  {
-    "game": "Rust",
-    "youtube_score": 43532034,
-    "youtube_new_videos": 6,
-    "youtube_view_units": 7255339,
-    "youtube_returning_videos": 6,
-    "hours": 43532034
+    "hours": 530596464
   },
   {
     "game": "ROB RUN",
-    "youtube_score": 7608650,
-    "youtube_new_videos": 5,
-    "youtube_view_units": 1521730,
-    "youtube_returning_videos": 7,
-    "hours": 7608650
-  },
-  {
-    "game": "Overwatch",
-    "youtube_score": 187077876,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 15589823,
-    "youtube_returning_videos": 0,
-    "hours": 187077876
-  },
-  {
-    "game": "Minecraft",
-    "youtube_score": 768690923,
-    "youtube_new_videos": 7,
-    "youtube_view_units": 109812989,
-    "youtube_returning_videos": 5,
-    "hours": 768690923
-  },
-  {
-    "game": "Path of Exile 2",
-    "youtube_score": 7286424,
+    "youtube_score": 19760016,
     "youtube_new_videos": 8,
-    "youtube_view_units": 910803,
+    "youtube_view_units": 2470002,
     "youtube_returning_videos": 4,
-    "hours": 7286424
+    "hours": 19760016
   },
   {
-    "game": "Dead by Daylight",
-    "youtube_score": 30760731,
-    "youtube_new_videos": 9,
-    "youtube_view_units": 3417859,
-    "youtube_returning_videos": 3,
-    "hours": 30760731
-  },
-  {
-    "game": "Apex Legends",
-    "youtube_score": 8134332,
+    "game": "Rust",
+    "youtube_score": 14881410,
     "youtube_new_videos": 6,
-    "youtube_view_units": 1355722,
+    "youtube_view_units": 2480235,
     "youtube_returning_videos": 6,
-    "hours": 8134332
-  },
-  {
-    "game": "World of Tanks",
-    "youtube_score": 0,
-    "youtube_new_videos": 0,
-    "youtube_view_units": 0,
-    "youtube_returning_videos": 0,
-    "hours": 0
-  },
-  {
-    "game": "Tibia",
-    "youtube_score": 372483,
-    "youtube_new_videos": 3,
-    "youtube_view_units": 124161,
-    "youtube_returning_videos": 9,
-    "hours": 372483
-  },
-  {
-    "game": "Deadlock",
-    "youtube_score": 1567336,
-    "youtube_new_videos": 4,
-    "youtube_view_units": 391834,
-    "youtube_returning_videos": 8,
-    "hours": 1567336
+    "hours": 14881410
   },
   {
     "game": "Marvel Rivals",
-    "youtube_score": 0,
-    "youtube_new_videos": 0,
-    "youtube_view_units": 0,
-    "youtube_returning_videos": 0,
-    "hours": 0
-  },
-  {
-    "game": "Teamfight Tactics",
-    "youtube_score": 2396418,
-    "youtube_new_videos": 6,
-    "youtube_view_units": 399403,
-    "youtube_returning_videos": 5,
-    "hours": 2396418
-  },
-  {
-    "game": "Warframe",
-    "youtube_score": 372172,
-    "youtube_new_videos": 2,
-    "youtube_view_units": 186086,
-    "youtube_returning_videos": 10,
-    "hours": 372172
-  },
-  {
-    "game": "Call of Duty: Warzone",
-    "youtube_score": 173020353,
+    "youtube_score": 136515489,
     "youtube_new_videos": 11,
-    "youtube_view_units": 15729123,
-    "youtube_returning_videos": 1,
-    "hours": 173020353
+    "youtube_view_units": 12410499,
+    "youtube_returning_videos": 0,
+    "hours": 136515489
   },
   {
-    "game": "Drunken Goddess Reflux",
-    "youtube_score": 142589810,
-    "youtube_new_videos": 5,
-    "youtube_view_units": 28517962,
-    "youtube_returning_videos": 7,
-    "hours": 142589810
+    "game": "Rocket League",
+    "youtube_score": 28189518,
+    "youtube_new_videos": 7,
+    "youtube_view_units": 4027074,
+    "youtube_returning_videos": 5,
+    "hours": 28189518
   },
   {
-    "game": "Rainbow Six Siege",
-    "youtube_score": 695922,
+    "game": "World of Tanks",
+    "youtube_score": 134170884,
+    "youtube_new_videos": 12,
+    "youtube_view_units": 11180907,
+    "youtube_returning_videos": 0,
+    "hours": 134170884
+  },
+  {
+    "game": "Overwatch",
+    "youtube_score": 1532556,
     "youtube_new_videos": 3,
-    "youtube_view_units": 231974,
-    "youtube_returning_videos": 9,
-    "hours": 695922
+    "youtube_view_units": 510852,
+    "youtube_returning_videos": 8,
+    "hours": 1532556
   },
   {
-    "game": "The Isle",
-    "youtube_score": 103929636,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 8660803,
-    "youtube_returning_videos": 0,
-    "hours": 103929636
+    "game": "Tibia",
+    "youtube_score": 573886,
+    "youtube_new_videos": 2,
+    "youtube_view_units": 286943,
+    "youtube_returning_videos": 10,
+    "hours": 573886
   },
   {
-    "game": "EA Sports FC 27",
-    "youtube_score": 22418844,
-    "youtube_new_videos": 6,
-    "youtube_view_units": 3736474,
-    "youtube_returning_videos": 6,
-    "hours": 22418844
-  },
-  {
-    "game": "QSMP",
-    "youtube_score": 21018576,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 1751548,
-    "youtube_returning_videos": 0,
-    "hours": 21018576
-  },
-  {
-    "game": "PUBG: BATTLEGROUNDS",
-    "youtube_score": 4439844,
-    "youtube_new_videos": 6,
-    "youtube_view_units": 739974,
-    "youtube_returning_videos": 3,
-    "hours": 4439844
-  },
-  {
-    "game": "I'm Only Sleeping",
-    "youtube_score": 7512,
-    "youtube_new_videos": 3,
-    "youtube_view_units": 2504,
-    "youtube_returning_videos": 9,
-    "hours": 7512
-  },
-  {
-    "game": "Call of Duty: Modern Warfare 4",
-    "youtube_score": 0,
-    "youtube_new_videos": 0,
-    "youtube_view_units": 0,
-    "youtube_returning_videos": 0,
-    "hours": 0
-  },
-  {
-    "game": "The Game Awards",
-    "youtube_score": 508721364,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 42393447,
-    "youtube_returning_videos": 0,
-    "hours": 508721364
-  },
-  {
-    "game": "Hearthstone",
-    "youtube_score": 13434378,
-    "youtube_new_videos": 6,
-    "youtube_view_units": 2239063,
-    "youtube_returning_videos": 6,
-    "hours": 13434378
+    "game": "Minecraft",
+    "youtube_score": 67164460,
+    "youtube_new_videos": 4,
+    "youtube_view_units": 16791115,
+    "youtube_returning_videos": 8,
+    "hours": 67164460
   },
   {
     "game": "Escape from Tarkov",
-    "youtube_score": 260856,
-    "youtube_new_videos": 2,
-    "youtube_view_units": 130428,
-    "youtube_returning_videos": 10,
-    "hours": 260856
+    "youtube_score": 2726964,
+    "youtube_new_videos": 3,
+    "youtube_view_units": 908988,
+    "youtube_returning_videos": 9,
+    "hours": 2726964
   },
   {
-    "game": "Among Us",
+    "game": "Dead by Daylight",
+    "youtube_score": 152839160,
+    "youtube_new_videos": 8,
+    "youtube_view_units": 19104895,
+    "youtube_returning_videos": 3,
+    "hours": 152839160
+  },
+  {
+    "game": "Apex Legends",
+    "youtube_score": 51102376,
+    "youtube_new_videos": 8,
+    "youtube_view_units": 6387797,
+    "youtube_returning_videos": 4,
+    "hours": 51102376
+  },
+  {
+    "game": "Call of Duty: Modern Warfare 4",
+    "youtube_score": 1676014932,
+    "youtube_new_videos": 12,
+    "youtube_view_units": 139667911,
+    "youtube_returning_videos": 0,
+    "hours": 1676014932
+  },
+  {
+    "game": "Deadlock",
+    "youtube_score": 10410894,
+    "youtube_new_videos": 6,
+    "youtube_view_units": 1735149,
+    "youtube_returning_videos": 6,
+    "hours": 10410894
+  },
+  {
+    "game": "Teamfight Tactics",
+    "youtube_score": 44675514,
+    "youtube_new_videos": 6,
+    "youtube_view_units": 7445919,
+    "youtube_returning_videos": 5,
+    "hours": 44675514
+  },
+  {
+    "game": "Street Fighter 6",
+    "youtube_score": 28612255,
+    "youtube_new_videos": 7,
+    "youtube_view_units": 4087465,
+    "youtube_returning_videos": 5,
+    "hours": 28612255
+  },
+  {
+    "game": "PUBG: BATTLEGROUNDS",
+    "youtube_score": 31924836,
+    "youtube_new_videos": 9,
+    "youtube_view_units": 3547204,
+    "youtube_returning_videos": 2,
+    "hours": 31924836
+  },
+  {
+    "game": "MARVEL Contest of Champions",
+    "youtube_score": 69991872,
+    "youtube_new_videos": 12,
+    "youtube_view_units": 5832656,
+    "youtube_returning_videos": 0,
+    "hours": 69991872
+  },
+  {
+    "game": "EA Sports FC 27",
+    "youtube_score": 15436512,
+    "youtube_new_videos": 6,
+    "youtube_view_units": 2572752,
+    "youtube_returning_videos": 6,
+    "hours": 15436512
+  },
+  {
+    "game": "Hollow Knight: Silksong",
+    "youtube_score": 389090868,
+    "youtube_new_videos": 12,
+    "youtube_view_units": 32424239,
+    "youtube_returning_videos": 0,
+    "hours": 389090868
+  },
+  {
+    "game": "Call of Duty: Warzone",
+    "youtube_score": 346151828,
+    "youtube_new_videos": 11,
+    "youtube_view_units": 31468348,
+    "youtube_returning_videos": 1,
+    "hours": 346151828
+  },
+  {
+    "game": "Drunken Goddess Reflux",
+    "youtube_score": 11467380,
+    "youtube_new_videos": 4,
+    "youtube_view_units": 2866845,
+    "youtube_returning_videos": 8,
+    "hours": 11467380
+  },
+  {
+    "game": "I'm Only Sleeping",
+    "youtube_score": 66654,
+    "youtube_new_videos": 3,
+    "youtube_view_units": 22218,
+    "youtube_returning_videos": 9,
+    "hours": 66654
+  },
+  {
+    "game": "Games + Demos",
     "youtube_score": 0,
     "youtube_new_videos": 0,
     "youtube_view_units": 0,
@@ -288,115 +272,131 @@
     "hours": 0
   },
   {
-    "game": "ARC Raiders",
-    "youtube_score": 11719445,
+    "game": "Rainbow Six Siege",
+    "youtube_score": 18000855,
     "youtube_new_videos": 5,
-    "youtube_view_units": 2343889,
-    "youtube_returning_videos": 6,
-    "hours": 11719445
+    "youtube_view_units": 3600171,
+    "youtube_returning_videos": 7,
+    "hours": 18000855
   },
   {
-    "game": "Street Fighter 6",
-    "youtube_score": 26512495,
-    "youtube_new_videos": 5,
-    "youtube_view_units": 5302499,
-    "youtube_returning_videos": 7,
-    "hours": 26512495
+    "game": "Monster Hunter Wilds",
+    "youtube_score": 80391060,
+    "youtube_new_videos": 12,
+    "youtube_view_units": 6699255,
+    "youtube_returning_videos": 0,
+    "hours": 80391060
   },
   {
     "game": "ELDEN RING",
-    "youtube_score": 10854482,
-    "youtube_new_videos": 2,
-    "youtube_view_units": 5427241,
-    "youtube_returning_videos": 10,
-    "hours": 10854482
-  },
-  {
-    "game": "AION 2",
-    "youtube_score": 1984452,
-    "youtube_new_videos": 6,
-    "youtube_view_units": 330742,
-    "youtube_returning_videos": 6,
-    "hours": 1984452
-  },
-  {
-    "game": "Games + Demos",
-    "youtube_score": 138,
-    "youtube_new_videos": 1,
-    "youtube_view_units": 138,
-    "youtube_returning_videos": 11,
-    "hours": 138
-  },
-  {
-    "game": "Old School RuneScape",
-    "youtube_score": 1734804,
+    "youtube_score": 73879112,
     "youtube_new_videos": 4,
-    "youtube_view_units": 433701,
+    "youtube_view_units": 18469778,
     "youtube_returning_videos": 8,
-    "hours": 1734804
-  },
-  {
-    "game": "Marathon",
-    "youtube_score": 3857966,
-    "youtube_new_videos": 7,
-    "youtube_view_units": 551138,
-    "youtube_returning_videos": 5,
-    "hours": 3857966
-  },
-  {
-    "game": "Fall Guys",
-    "youtube_score": 231622176,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 19301848,
-    "youtube_returning_videos": 0,
-    "hours": 231622176
-  },
-  {
-    "game": "The Legend of Zelda: Ocarina of Time",
-    "youtube_score": 120522080,
-    "youtube_new_videos": 8,
-    "youtube_view_units": 15065260,
-    "youtube_returning_videos": 4,
-    "hours": 120522080
+    "hours": 73879112
   },
   {
     "game": "Petit Planet",
-    "youtube_score": 661215,
-    "youtube_new_videos": 3,
-    "youtube_view_units": 220405,
+    "youtube_score": 416310,
+    "youtube_new_videos": 2,
+    "youtube_view_units": 208155,
+    "youtube_returning_videos": 10,
+    "hours": 416310
+  },
+  {
+    "game": "Sea of Thieves",
+    "youtube_score": 436912047,
+    "youtube_new_videos": 11,
+    "youtube_view_units": 39719277,
+    "youtube_returning_videos": 0,
+    "hours": 436912047
+  },
+  {
+    "game": "Hearthstone",
+    "youtube_score": 2858544,
+    "youtube_new_videos": 9,
+    "youtube_view_units": 317616,
+    "youtube_returning_videos": 3,
+    "hours": 2858544
+  },
+  {
+    "game": "AION 2",
+    "youtube_score": 3767540,
+    "youtube_new_videos": 5,
+    "youtube_view_units": 753508,
+    "youtube_returning_videos": 7,
+    "hours": 3767540
+  },
+  {
+    "game": "Guild Wars 2",
+    "youtube_score": 25059624,
+    "youtube_new_videos": 12,
+    "youtube_view_units": 2088302,
+    "youtube_returning_videos": 0,
+    "hours": 25059624
+  },
+  {
+    "game": "ARC Raiders",
+    "youtube_score": 263312,
+    "youtube_new_videos": 2,
+    "youtube_view_units": 131656,
     "youtube_returning_videos": 9,
-    "hours": 661215
+    "hours": 263312
+  },
+  {
+    "game": "Warframe",
+    "youtube_score": 421300,
+    "youtube_new_videos": 2,
+    "youtube_view_units": 210650,
+    "youtube_returning_videos": 10,
+    "hours": 421300
+  },
+  {
+    "game": "Old School RuneScape",
+    "youtube_score": 8831990,
+    "youtube_new_videos": 5,
+    "youtube_view_units": 1766398,
+    "youtube_returning_videos": 7,
+    "hours": 8831990
   },
   {
     "game": "Star Citizen",
-    "youtube_score": 65696352,
-    "youtube_new_videos": 12,
-    "youtube_view_units": 5474696,
-    "youtube_returning_videos": 0,
-    "hours": 65696352
+    "youtube_score": 39825120,
+    "youtube_new_videos": 6,
+    "youtube_view_units": 6637520,
+    "youtube_returning_videos": 6,
+    "hours": 39825120
   },
   {
-    "game": "Silent Still III",
-    "youtube_score": 662772,
+    "game": "Black Desert",
+    "youtube_score": 36153156,
     "youtube_new_videos": 12,
-    "youtube_view_units": 55231,
+    "youtube_view_units": 3012763,
     "youtube_returning_videos": 0,
-    "hours": 662772
+    "hours": 36153156
   },
   {
-    "game": "FINAL FANTASY XIV ONLINE",
-    "youtube_score": 26648988,
+    "game": "ROBLOX",
+    "youtube_score": 748933860,
     "youtube_new_videos": 12,
-    "youtube_view_units": 2220749,
+    "youtube_view_units": 62411155,
     "youtube_returning_videos": 0,
-    "hours": 26648988
+    "hours": 748933860
   },
   {
-    "game": "Age of Empires II",
-    "youtube_score": 122836608,
+    "game": "EXODUS",
+    "youtube_score": 21704928,
     "youtube_new_videos": 12,
-    "youtube_view_units": 10236384,
+    "youtube_view_units": 1808744,
     "youtube_returning_videos": 0,
-    "hours": 122836608
+    "hours": 21704928
+  },
+  {
+    "game": "Left 4 Dead 2",
+    "youtube_score": 133958814,
+    "youtube_new_videos": 11,
+    "youtube_view_units": 12178074,
+    "youtube_returning_videos": 0,
+    "hours": 133958814
   }
 ]
